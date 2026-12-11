@@ -19,7 +19,7 @@
 
 [Sentido Inversor](https://sentidoinversor.com) es un proyecto de educación financiera en español: un libro sobre inversión en dividendos, una web con tienda y un screener en Python. Lo lleva una sola persona, la autora, que define el método y aprueba cada cambio. El trabajo técnico y de revisión lo hacen herramientas de IA, cada una con un papel distinto.
 
-Dos resultados de este trabajo están en repositorios aparte: el [screener de dividendos en Python](https://github.com/mcampo82021-ai/screener-dividendos-python) y el [estudio de caso de la tienda WooCommerce](https://github.com/mcampo82021-ai/caso-ecommerce-woocommerce).
+Dos resultados de este trabajo están en repositorios aparte: el [screener de dividendos en Python](https://github.com/mcampo82021-ai/screener-dividendos-python) y el [estudio de caso de la tienda WooCommerce](https://github.com/mcampo82021-ai/caso-woocommerce-sentido-inversor).
 
 | Herramienta | Papel |
 | --- | --- |
